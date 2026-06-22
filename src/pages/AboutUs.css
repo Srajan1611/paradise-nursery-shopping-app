@@ -1,0 +1,55 @@
+.about-us {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  padding: 2rem;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 3rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-title {
+  font-size: 2.5rem;
+  color: #2d5a27;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.about-content {
+  line-height: 1.8;
+}
+
+.about-description {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.about-mission,
+.about-info {
+  margin-bottom: 2rem;
+}
+
+.about-mission h2,
+.about-info h2 {
+  font-size: 1.8rem;
+  color: #2d5a27;
+  margin-bottom: 1rem;
+}
+
+.about-mission p,
+.about-info p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.about-info p:last-child {
+  margin-bottom: 0;
+}
